@@ -1,5 +1,7 @@
 # VMware Azure Hybrid Internal Developer Platform
 
+Built in a company lab in May 2026. The Azure part is paused, waiting for account permissions.
+
 Production-style hybrid cloud platform lab using VMware vSphere, RKE2, Harbor, Longhorn, MetalLB, NGINX Ingress, Gitea, Argo CD, Gitea Actions, cert-manager, Crossplane, and Azure provider foundations.
 
 **GitHub description:** Hybrid internal developer platform lab on VMware vSphere with RKE2, Harbor, Longhorn, MetalLB ingress, Gitea, Argo CD GitOps, Gitea Actions CI, Crossplane, and Azure provider integration.
@@ -120,7 +122,7 @@ Next:
 Longhorn tunnel:
 
 ```powershell
-ssh -i $env:USERPROFILE\.ssh\hybrid-cloud-idp -L 30080:172.25.188.90:30080 root@172.25.188.94
+ssh -i <key> -L 30080:<control-plane-ip>:30080 <user>@<utility-host>
 ```
 
 ## Validation Snapshot
